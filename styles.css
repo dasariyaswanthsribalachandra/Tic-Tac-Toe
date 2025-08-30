@@ -1,0 +1,69 @@
+body { 
+    text-align: center; 
+    font-family: Arial, sans-serif; 
+    background: #f0f4f8;
+    color: #333;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3,100px);
+    grid-template-rows: repeat(3,100px);
+    gap: 8px;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+.grid div {
+    border: 2px solid #444;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    cursor: pointer;
+    background: #fff;
+    border-radius: 8px;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.grid div:hover { 
+    background: #dfefff; 
+    transform: scale(1.05);
+}
+
+#Player1, #Player2  {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    border: 2px solid #444;
+    cursor: pointer;
+    background: #f8f8f8;
+    border-radius: 6px;
+    transition: background 0.3s, color 0.3s;
+}
+
+#Player1.active { background: #4CAF50; color: #fff; }
+#Player2.active { background: #ff5722; color: #fff; }
+
+#msg { 
+    margin-top: 20px; 
+    font-weight: bold; 
+    font-size: 1.3rem;
+    color: #222;
+}
+
+#restart {
+    margin-top: 20px;
+    padding: 10px 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    background: #2196f3;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    transition: background 0.3s;
+}
+
+#restart:hover { 
+    background: #1976d2; 
+}
